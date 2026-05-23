@@ -4,7 +4,7 @@ Print 60 × 30 mm deckbox labels on a thermal label printer. Type a card name an
 optional subtitle, pick mana colors, and hit **Print** — or drive it from the
 command line for batch workflows.
 
-![Sample Label](test/test-label.png)
+![Sample Label](test/fixtures/test-label.png)
 
 ## Features
 
